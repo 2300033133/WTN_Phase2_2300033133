@@ -1,4 +1,4 @@
-# Environment secrets (keep safe example templates)
+﻿# Environment secrets (keep safe example templates)
 .env
 .env.*
 **/.env
