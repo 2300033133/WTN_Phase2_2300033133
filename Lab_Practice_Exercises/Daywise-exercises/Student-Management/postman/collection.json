@@ -1,0 +1,70 @@
+{
+ "info": {
+  "name": "Student Management",
+  "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+ },
+ "item": [
+  {
+   "name": "Add",
+   "request": {
+    "method": "POST",
+    "url": "http://localhost:8080/students",
+    "header": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"studentId\": 201, \"studentName\": \"Asha\", \"department\": \"CSE\", \"email\": \"asha@example.com\", \"marks\": 80}"
+    }
+   }
+  },
+  {
+   "name": "List",
+   "request": {
+    "method": "GET",
+    "url": "http://localhost:8080/students"
+   }
+  },
+  {
+   "name": "Get",
+   "request": {
+    "method": "GET",
+    "url": "http://localhost:8080/students/201"
+   }
+  },
+  {
+   "name": "Update",
+   "request": {
+    "method": "PUT",
+    "url": "http://localhost:8080/students/201",
+    "header": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"studentId\": 201, \"studentName\": \"Asha\", \"department\": \"CSE\", \"email\": \"asha@example.com\", \"marks\": 80}"
+    }
+   }
+  },
+  {
+   "name": "Page",
+   "request": {
+    "method": "GET",
+    "url": "http://localhost:8080/student-pages?sortBy=marks"
+   }
+  },
+  {
+   "name": "Delete",
+   "request": {
+    "method": "DELETE",
+    "url": "http://localhost:8080/students/201"
+   }
+  }
+ ]
+}

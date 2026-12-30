@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="720" viewBox="0 0 1120 720" role="img" aria-labelledby="title description">
+  <title id="title">Monolithic Student Management Architecture</title>
+  <desc id="description">One Spring Boot application contains Student, Course, Marks, and Department modules and connects to one shared MySQL database.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 12 6 L 0 12 z" fill="#3b536f"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#17324d" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1120" height="720" fill="#f3f6fb"/>
+
+  <text x="560" y="54" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="700" fill="#18324b">
+    Student Management System
+  </text>
+  <text x="560" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#587087">
+    Monolithic Architecture | One application, four modules, one shared database
+  </text>
+
+  <rect x="95" y="120" width="930" height="375" rx="20" fill="#ffffff" stroke="#315b86" stroke-width="3" filter="url(#shadow)"/>
+  <path d="M115 120 H1005 Q1025 120 1025 140 V184 H95 V140 Q95 120 115 120 Z" fill="#214e78"/>
+  <text x="560" y="160" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">
+    Spring Boot Application
+  </text>
+  <text x="560" y="211" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#647c92">
+    Single deployable application
+  </text>
+
+  <g filter="url(#shadow)">
+    <rect x="155" y="238" width="360" height="95" rx="14" fill="#e9f2ff" stroke="#7aa7e0" stroke-width="1.5"/>
+    <rect x="605" y="238" width="360" height="95" rx="14" fill="#eaf8f2" stroke="#73b99b" stroke-width="1.5"/>
+    <rect x="155" y="365" width="360" height="95" rx="14" fill="#fff4e8" stroke="#dfa767" stroke-width="1.5"/>
+    <rect x="605" y="365" width="360" height="95" rx="14" fill="#f4edff" stroke="#a48bd3" stroke-width="1.5"/>
+  </g>
+
+  <circle cx="193" cy="285" r="18" fill="#3976bf"/>
+  <text x="193" y="291" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">S</text>
+  <text x="225" y="281" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#18324b">Student Module</text>
+  <text x="225" y="307" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#587087">Student records and APIs</text>
+
+  <circle cx="643" cy="285" r="18" fill="#33936c"/>
+  <text x="643" y="291" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">C</text>
+  <text x="675" y="281" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#18324b">Course Module</text>
+  <text x="675" y="307" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#587087">Course records and APIs</text>
+
+  <circle cx="193" cy="412" r="18" fill="#cf812e"/>
+  <text x="193" y="418" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">M</text>
+  <text x="225" y="408" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#18324b">Marks Module</text>
+  <text x="225" y="434" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#587087">Student marks and scores</text>
+
+  <circle cx="643" cy="412" r="18" fill="#7959b5"/>
+  <text x="643" y="418" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">D</text>
+  <text x="675" y="408" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#18324b">Department Module</text>
+  <text x="675" y="434" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#587087">Department records and APIs</text>
+
+  <line x1="560" y1="495" x2="560" y2="561" stroke="#3b536f" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="579" y="515" width="96" height="28" rx="14" fill="#f3f6fb"/>
+  <text x="627" y="534" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#3b536f">JPA / JDBC</text>
+
+  <g filter="url(#shadow)">
+    <rect x="390" y="575" width="340" height="85" fill="#e7eef5" stroke="#46627d" stroke-width="2"/>
+    <ellipse cx="560" cy="575" rx="170" ry="24" fill="#f5f8fb" stroke="#46627d" stroke-width="2"/>
+    <path d="M390 660 C390 673 466 684 560 684 C654 684 730 673 730 660" fill="none" stroke="#46627d" stroke-width="2"/>
+    <path d="M390 575 V660 M730 575 V660" stroke="#46627d" stroke-width="2"/>
+  </g>
+  <text x="560" y="616" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#18324b">
+    Shared MySQL Database
+  </text>
+  <text x="560" y="642" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#587087">
+    student_db
+  </text>
+</svg>
