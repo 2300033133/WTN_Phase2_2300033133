@@ -1,0 +1,31 @@
+CREATE TABLE attendance_event_dead_letter_replay_attempt (
+    replay_attempt_id VARCHAR(36) NOT NULL,
+    dead_letter_id VARCHAR(36) NOT NULL,
+    request_id VARCHAR(36) NOT NULL,
+    approval_request_id VARCHAR(36) NULL,
+    replay_kind VARCHAR(16) NOT NULL,
+    original_event_id VARCHAR(36) NULL,
+    original_payload_sha256 VARCHAR(64) NOT NULL,
+    replay_event_id VARCHAR(36) NULL,
+    replay_payload_sha256 VARCHAR(64) NULL,
+    replay_payload LONGTEXT NULL,
+    requested_by_user_id BIGINT NOT NULL,
+    requested_by_username VARCHAR(120) NOT NULL,
+    approved_by_user_id BIGINT NULL,
+    approved_by_username VARCHAR(120) NULL,
+    operator_reason VARCHAR(255) NOT NULL,
+    approval_reason VARCHAR(255) NULL,
+    requested_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6),
+    approved_at DATETIME(6) NULL,
+    completed_at DATETIME(6) NULL,
+    outcome VARCHAR(32) NOT NULL,
+    failure_code VARCHAR(64) NULL,
+    PRIMARY KEY (replay_attempt_id),
+    UNIQUE KEY uq_attendance_dead_letter_replay_request (request_id),
+    UNIQUE KEY uq_attendance_dead_letter_replay_approval_request (approval_request_id),
+    KEY idx_attendance_dead_letter_replay_history (dead_letter_id, requested_at),
+    KEY idx_attendance_dead_letter_replay_outcome (outcome, requested_at),
+    CONSTRAINT fk_attendance_dead_letter_replay_source
+        FOREIGN KEY (dead_letter_id)
+        REFERENCES attendance_event_dead_letter (dead_letter_id)
+) ENGINE=InnoDB;

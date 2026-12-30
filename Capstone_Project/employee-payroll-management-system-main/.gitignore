@@ -1,0 +1,42 @@
+# Environment secrets (keep safe example templates)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!.env.*.example
+!**/.env.example
+!**/.env.*.example
+
+# Build outputs and generated files
+**/target/
+**/build/
+**/node_modules/
+**/dist/
+**/generated/
+**/generated-sources/
+**/*.class
+
+# Logs and temporary files
+*.log
+**/logs/
+**/log/
+*.tmp
+*.temp
+*.swp
+*~
+**/test-result.txt
+
+# Private employee files and generated payslips
+**/payslips/
+**/generated-payslips/
+**/employee-documents/
+**/private-employee-documents/
+**/private-documents/
+**/uploads/
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
