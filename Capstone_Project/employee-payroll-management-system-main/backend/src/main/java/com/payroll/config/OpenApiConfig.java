@@ -17,10 +17,10 @@ import java.util.List;
 @Configuration
 @OpenAPIDefinition(
         info = @Info(
-                title = "Employee Payroll Management System API",
+                title = "Employee Management and Payroll System API",
                 version = "1.0.0",
                 description = "Enterprise Edition — Authentication, Employee, Department, Attendance, Leave, Payroll, Reports",
-                contact = @Contact(name = "Anurag Kumar")
+                contact = @Contact(name = "Vyshnavi")
         ),
         security = @SecurityRequirement(name = "bearerAuth")
 )
